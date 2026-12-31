@@ -42,6 +42,7 @@ enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 rootProject.name = "PekMovies"
 
 include(":app")
+include(":core:data", ":core:database", ":core:domain", ":core:model")
 
 // Shared with other Pek apps, from the repository pek-platform
 apply(from = "pek-platform/modules.settings.gradle.kts")
