@@ -20,6 +20,7 @@ roborazzi {
 }
 
 dependencies {
+    implementation(projects.core.data)
     implementation(projects.platform.ui)
 
     implementation(libs.androidx.activity.compose)
