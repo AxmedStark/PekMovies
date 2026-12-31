@@ -5,6 +5,10 @@ All notable changes to PekMovies will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.2] - 2026-12-31
+### Added
+- **Blind Pick Rules:** The app knows which movies of your list can win tonight: by length, by genre and by your earlier answers. "Later" brings a movie back after 7 days. When nothing is left, it knows why. There is no screen for it yet.
+
 ## [0.1.1] - 2026-12-31
 ### Added
 - **My List:** The app can save the movies you want to see on the phone, without an account. There is no screen for it yet.
