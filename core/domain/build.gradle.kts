@@ -6,4 +6,6 @@ dependencies {
     api(projects.core.model)
     api(projects.platform.common)
     api(libs.kotlinx.coroutines.core)
+
+    testImplementation(libs.truth)
 }
