@@ -27,7 +27,9 @@ git submodule update --init
 ./gradlew assembleDevDebug
 ```
 
-No keys and no Firebase config are needed so far.
+The app builds without a key, but can't find movies then. Copy
+`secrets.properties.example` to `secrets.properties` and fill in `TMDB_API_KEY`
+from https://www.themoviedb.org/settings/api. No Firebase config is needed so far.
 
 ## Common commands
 
